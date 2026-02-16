@@ -1,0 +1,112 @@
+.image {
+    width: 480px;
+    height: auto;
+}
+.title {
+    width: 480px;
+    text-align: center;
+}
+.cbju {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+.option {
+    display: flex;
+    flex-direction: column;
+    color: gray;
+    align-items: center;
+}
+.option h4 {
+    margin: 2px;
+    margin-bottom: 4px;
+}
+.option p {
+    margin: 0;
+}
+.done {
+    width: 120px;
+    height: auto;
+}
+.secondary {
+    color: gray;
+}
+.order_id {
+    font-size: 5rem; /* большой размер */
+    font-weight: bold;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 5px rgb(52, 34, 134), 0 0 10px rgb(52, 34, 134),
+        0 0 20px rgb(52, 34, 134), 0 0 40px rgb(52, 34, 134),
+        0 0 80px rgb(52, 34, 134); /* неоновая подсветка */
+    margin: 10px 0; /* отступы сверху/снизу */
+    letter-spacing: 7px; /* чуть "растянуть" цифры */
+}
+.loader {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.loader img {
+    width: 50px;
+    height: auto;
+}
+.main {
+    display: flex;
+    flex-direction: column;
+}
+
+.ingredient_info {
+    width: 96%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.ingredient_info_image {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    background: linear-gradient(#000000, #000000) padding-box,
+        linear-gradient(45deg, #8b5cf6, #ec4899, #6366f1) border-box;
+    overflow: hidden;
+    position: relative;
+    margin-right: 15px;
+}
+
+.ingredient_info_image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ingredient_info_text {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.ingredient_info_cost {
+    display: flex;
+    align-items: center;
+}
+.bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.status {
+    color: rgb(58, 171, 199);
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.name {
+    margin-bottom: 5px;
+    margin-top: 0;
+}

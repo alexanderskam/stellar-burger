@@ -1,0 +1,30 @@
+.constructor-main {
+    margin-top: 100px;
+    margin-left: 10%;
+    width: 100%;
+}
+
+.constructor-scroll {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-height: 45vh;
+}
+.order-form {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.order-form-price {
+    position: absolute; /* центрируем относительно контейнера */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+}
+
+.order-form button {
+    margin-left: auto;
+}

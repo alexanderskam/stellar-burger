@@ -1,0 +1,14 @@
+.created {
+    color: white;
+    margin-top: 0;
+}
+
+.done {
+    color: aqua;
+    margin-top: 0;
+}
+
+.pending {
+    color: yellow;
+    margin-top: 0;
+}

@@ -1,0 +1,32 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: auto;
+    height: auto;
+    border-radius: 15px;
+    max-width: 60%;
+    background-color: #1c1c21;
+}
+
+.hat {
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px;
+    color: gray;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    margin-top: 0;
+    align-items: center;
+}
+.pointer {
+    cursor: pointer;
+}

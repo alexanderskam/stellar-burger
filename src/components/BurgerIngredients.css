@@ -1,0 +1,51 @@
+.BI-main {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 92vh;
+    width: 100%;
+}
+.tabs {
+    display: flex;
+    justify-content: space-between;
+}
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* две карточки в ряд */
+}
+
+/* мобильный — 1 карточка */
+@media (max-width: 600px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* планшет — 2 карточки */
+@media (min-width: 601px) and (max-width: 1349px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* десктоп — 3 карточки */
+@media (min-width: 1350px) {
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.scrollbar {
+    box-sizing: border-box;
+}
+
+.ingredients-loading {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.ingredients-loading img {
+    width: 50px;
+    height: auto;
+}

@@ -1,0 +1,27 @@
+.main {
+    display: flex;
+    align-items: center;
+    position: relative;
+    justify-content: space-between;
+}
+
+.center-word {
+    display: flex;
+    align-items: center;
+}
+
+.column-left {
+    display: flex;
+    margin-left: 8%;
+}
+
+.column-right {
+    display: flex;
+    margin-right: 8%;
+}
+
+.Logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
